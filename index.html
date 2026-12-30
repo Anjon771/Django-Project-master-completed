@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Good Polish | Sit down, sir</title>
+<meta name="description" content="A shoe shop page where a brush makes a dull old shoe shine as you scroll.">
+<link rel="icon" href="img/red.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Good Polish</a>
+  <nav aria-label="Main"><a href="#make">Polish</a><a href="#menu">Shoes</a><a href="#about">Care</a><a href="#find">Repair</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="tin" aria-hidden="true"></div>
+  <h1><span><i>Sit down,</i></span> <span><i>look up</i></span></h1>
+  <div class="prod"><img src="img/loafer.webp" alt="A brown leather loafer" width="1358" height="588"></div>
+  <div class="say"><p>Twelve kinds of shoes, and a free shine with every pair for as long as you own them.</p><a class="btn" href="#menu">See the shoes</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="last"><img class="old" src="img/loafer.webp" alt=""><img class="fresh" src="img/loafer.webp" alt=""><svg viewBox="0 0 600 420"><g id="brush"><path d="M-74-44Q0-86 74-44L66-8H-66Z" fill="#c4501b"/><path d="M-62-52Q0-80 62-52" stroke="#e98350" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-62 -8V22" stroke="#2a1509" stroke-width="6"/><path d="M-53 -8V26" stroke="#2a1509" stroke-width="6"/><path d="M-44 -8V30" stroke="#2a1509" stroke-width="6"/><path d="M-35 -8V22" stroke="#2a1509" stroke-width="6"/><path d="M-26 -8V26" stroke="#2a1509" stroke-width="6"/><path d="M-17 -8V30" stroke="#2a1509" stroke-width="6"/><path d="M-8 -8V22" stroke="#2a1509" stroke-width="6"/><path d="M1 -8V26" stroke="#2a1509" stroke-width="6"/><path d="M10 -8V30" stroke="#2a1509" stroke-width="6"/><path d="M19 -8V22" stroke="#2a1509" stroke-width="6"/><path d="M28 -8V26" stroke="#2a1509" stroke-width="6"/><path d="M37 -8V30" stroke="#2a1509" stroke-width="6"/><path d="M46 -8V22" stroke="#2a1509" stroke-width="6"/><path d="M55 -8V26" stroke="#2a1509" stroke-width="6"/><path d="M64 -8V30" stroke="#2a1509" stroke-width="6"/></g><g id="st" fill="#fff"><g><path d="M0-40Q5-5 40 0Q5 5 0 40Q-5 5-40 0Q-5-5 0-40Z"/></g><g><path d="M0-40Q5-5 40 0Q5 5 0 40Q-5 5-40 0Q-5-5 0-40Z"/></g><g><path d="M0-40Q5-5 40 0Q5 5 0 40Q-5 5-40 0Q-5-5 0-40Z"/></g><g><path d="M0-40Q5-5 40 0Q5 5 0 40Q-5 5-40 0Q-5-5 0-40Z"/></g></g></svg></div></div>
+  <div><h2>Five minutes, two brushes</h2><ol id="steps">
+    <li><h3>Dust first</h3><p>Old rain, old roads, one wedding.</p></li>
+    <li><h3>A little wax</h3><p>A very little. Less than that.</p></li>
+    <li><h3>Now quickly</h3><p>Small, fast strokes. This part is loud.</p></li>
+    <li><h3>Look at that</h3><p>You can see the lamp in it. And your nose.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Twelve kinds</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Feed the leather</h2><p class="rise">Once a month: brush, wax, wait ten minutes, brush again. If it rains, stuff them with newspaper and keep them away from the heater.</p><p class="rise">Leather is skin. It likes the same things you do.</p></div>
+  <div class="pic2 rise"><img src="img/red.webp" alt="A shiny red high heel" width="380" height="481" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/berry.webp" alt="A berry red suede heel" width="679" height="447" loading="lazy"></div>
+  <div><h2 class="rise">Bring the old ones</h2><p class="rise">New heels in one hour, new soles in two days. We have saved shoes that a dog had already finished with.</p><p class="rise"><a class="btn" href="#menu">Choose a pair</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(29vw,464px)"><span style="--i:0">S</span><span style="--i:1">h</span><span style="--i:2">i</span><span style="--i:3">n</span><span style="--i:4">y</span></p><div class="wrap foot"><p>Mind the puddle.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
